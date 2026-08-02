@@ -1,0 +1,23 @@
+{
+  "name": "front",
+  "version": "0.0.0",
+  "private": true,
+  "packageManager": "pnpm@11.5.3",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "start": "turbo run start",
+    "check-types": "turbo run check-types",
+    "test": "turbo run test",
+    "lint": "biome check",
+    "format": "biome format --write"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.6",
+    "lefthook": "^2.1.10",
+    "turbo": "^2.10.8"
+  }
+}

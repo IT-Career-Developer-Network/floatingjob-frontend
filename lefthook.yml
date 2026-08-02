@@ -1,0 +1,7 @@
+pre-commit:
+  jobs:
+    # 파일 목록으로 좁혀지지 않는 검사는 여기 넣지 않는다. 타입 검사가 빠져 있는
+    # 이유는 docs/decisions/0004-lefthook.md 에 있다.
+    - name: lint
+      glob: "*.{js,jsx,ts,tsx,mts,cts,json,jsonc,css}"
+      run: pnpm exec biome check --no-errors-on-unmatched {staged_files}
