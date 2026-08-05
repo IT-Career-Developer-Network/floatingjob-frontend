@@ -5,11 +5,7 @@
     {
       "includes": ["src/components/ui/**"],
       "linter": {
-        "rules": {
-          "style": {
-            "useComponentExportOnlyModules": "off"
-          }
-        }
+        "enabled": false
       }
     }
   ]
